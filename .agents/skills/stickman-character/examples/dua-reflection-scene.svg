@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920" role="img" aria-labelledby="sceneTitle sceneDesc">
+  <title id="sceneTitle">Serene Stickman Du'a Scene at Dawn</title>
+  <desc id="sceneDesc">Minimalist stickman seated calmly on a prayer rug raising both hands in du'a under a dawn sky with a delicate crescent moon and gentle Arabic Quran verse overlay.</desc>
+
+  <defs>
+    <!-- Fajr Serenity sky gradient -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16213E" />
+      <stop offset="48%" stop-color="#2E4369" />
+      <stop offset="76%" stop-color="#8C735B" />
+      <stop offset="88%" stop-color="#E4B363" />
+      <stop offset="100%" stop-color="#20283A" />
+    </linearGradient>
+
+    <!-- Soft radial halo behind horizon -->
+    <radialGradient id="dawnHalo" cx="50%" cy="74%" r="42%">
+      <stop offset="0%" stop-color="#F2D388" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#E4B363" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#16213E" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Soft moon mask -->
+    <mask id="crescentMask">
+      <rect x="0" y="0" width="1080" height="1920" fill="white" />
+      <circle cx="806" cy="242" r="46" fill="black" />
+    </mask>
+
+    <style>
+      .ink {
+        fill: none;
+        stroke: #F7F1E3;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .breathe {
+        animation: gentleBreathe 4.5s ease-in-out infinite;
+        transform-origin: 540px 1410px;
+      }
+      .glowPulse {
+        animation: softPulse 5.5s ease-in-out infinite;
+      }
+      .moteSlow {
+        animation: floatUp 11s ease-in-out infinite;
+      }
+      .moteAlt {
+        animation: floatUp 14s ease-in-out infinite 2s;
+      }
+      .ayahFade {
+        animation: softFade 1.8s ease-out forwards;
+      }
+      .verse-ar {
+        font-family: "Amiri", "Scheherazade New", "Noto Naskh Arabic", serif;
+        fill: #F7F1E3;
+        text-anchor: middle;
+        direction: rtl;
+        unicode-bidi: isolate;
+      }
+      .ref-ar {
+        font-family: "Tajawal", "Cairo", "Noto Naskh Arabic", sans-serif;
+        fill: #F2D388;
+        text-anchor: middle;
+        direction: rtl;
+        unicode-bidi: isolate;
+      }
+      @keyframes gentleBreathe {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      @keyframes softPulse {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1; }
+      }
+      @keyframes floatUp {
+        0% { transform: translateY(18px); opacity: 0; }
+        25% { opacity: 0.55; }
+        75% { opacity: 0.45; }
+        100% { transform: translateY(-90px); opacity: 0; }
+      }
+      @keyframes softFade {
+        0% { opacity: 0; transform: translateY(12px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+    </style>
+  </defs>
+
+  <!-- Sky & Dawn Glow -->
+  <rect width="1080" height="1920" fill="url(#skyGrad)" />
+  <rect width="1080" height="1920" fill="url(#dawnHalo)" class="glowPulse" />
+
+  <!-- Subtle Distant Stars -->
+  <g fill="#F7F1E3" opacity="0.55">
+    <circle cx="210" cy="240" r="2.2" />
+    <circle cx="330" cy="180" r="1.8" />
+    <circle cx="480" cy="295" r="2.0" />
+    <circle cx="640" cy="200" r="1.7" />
+    <circle cx="890" cy="360" r="2.2" />
+    <circle cx="150" cy="430" r="1.6" />
+    <circle cx="940" cy="520" r="1.8" />
+  </g>
+
+  <!-- Delicate Crescent Moon -->
+  <circle cx="785" cy="260" r="48" fill="#F2D388" opacity="0.92" mask="url(#crescentMask)" />
+
+  <!-- Soft Distant Mosque Silhouette on Horizon -->
+  <path d="M 0 1445 L 180 1445 Q 250 1355 320 1445 L 760 1445 Q 820 1390 880 1445 L 1080 1445 L 1080 1920 L 0 1920 Z" fill="#131B2E" opacity="0.55" />
+
+  <!-- Ground Foreground -->
+  <rect x="0" y="1450" width="1080" height="470" fill="#0F172A" />
+
+  <!-- Minimalist Prayer Rug (trapezoid + subtle mihrab arch) -->
+  <polygon points="365,1465 715,1465 785,1575 295,1575" fill="#1C2942" stroke="#E4B363" stroke-opacity="0.45" stroke-width="3" />
+  <path d="M 475 1560 L 475 1502 Q 540 1468 605 1502 L 605 1560" fill="none" stroke="#E4B363" stroke-opacity="0.32" stroke-width="2.5" />
+
+  <!-- Floating Light Motes -->
+  <g fill="#F2D388">
+    <circle cx="430" cy="1230" r="4" class="moteSlow" />
+    <circle cx="655" cy="1190" r="3.5" class="moteAlt" />
+    <circle cx="515" cy="1090" r="3" class="moteAlt" />
+    <circle cx="595" cy="1290" r="4.5" class="moteSlow" />
+    <circle cx="380" cy="1340" r="3" class="moteAlt" />
+    <circle cx="710" cy="1310" r="3.2" class="moteSlow" />
+  </g>
+
+  <!-- Minimalist Stickman Character (Pose: dua_sitting, head r = 46) -->
+  <g class="breathe">
+    <!-- Knees / seated legs on prayer rug -->
+    <path class="ink" stroke-width="9" d="M 540 1395 L 495 1475 L 575 1485" />
+    <path class="ink" stroke-width="9" d="M 540 1395 L 585 1470 L 635 1472" opacity="0.82" />
+
+    <!-- Torso (calm upright curve) -->
+    <path class="ink" stroke-width="9.5" d="M 540 1395 Q 536 1335 540 1280" />
+
+    <!-- Raised Arms & Open Hands in Du'a -->
+    <path class="ink" stroke-width="8.5" d="M 540 1302 L 486 1340 L 458 1292 Q 454 1280 466 1276" />
+    <path class="ink" stroke-width="8.5" d="M 540 1302 L 594 1340 L 622 1292 Q 626 1280 614 1276" />
+
+    <!-- Subtle Cupped Palms -->
+    <path class="ink" stroke-width="5.5" d="M 464 1276 Q 480 1266 495 1278" />
+    <path class="ink" stroke-width="5.5" d="M 616 1276 Q 600 1266 585 1278" />
+
+    <!-- Head (clean circle, r = 46) -->
+    <circle cx="540" cy="1220" r="46" fill="#18233A" stroke="#F7F1E3" stroke-width="8.5" />
+
+    <!-- Gentle closed peaceful eyes -->
+    <path class="ink" stroke-width="4" d="M 518 1222 Q 525 1228 532 1222" />
+    <path class="ink" stroke-width="4" d="M 548 1222 Q 555 1228 562 1222" />
+  </g>
+
+  <!-- Verified Arabic Text Overlay in Upper Safe Zone (y = 280..860) -->
+  <g class="ayahFade">
+    <text x="540" y="590" font-size="68" class="verse-ar">﴿رَبِّ اشْرَحْ لِي صَدْرِي﴾</text>
+    <line x1="450" y1="642" x2="630" y2="642" stroke="#F2D388" stroke-width="2" stroke-opacity="0.65" />
+    <text x="540" y="700" font-size="34" class="ref-ar">سورة طه • آية 25</text>
+    <text x="540" y="782" font-size="32" class="verse-ar" opacity="0.88">اللهم طمأنينة تسكن قلوبنا</text>
+  </g>
+</svg>
